@@ -5,6 +5,11 @@ draft: false
 weight: 1
 type: roadmap
 summary: Co-op cloud can be configured to use both self-signed SSL certs for local domains, and real letsencrypt certificates for HTTPS on internet domains
+params:
+  status: in-progress
+  assigned:
+    - username: Chris Davey
+      role: Development
 ---
 
 {{< user_story >}}
